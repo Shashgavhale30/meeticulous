@@ -4,7 +4,6 @@ A complete, responsive **Design from Scratch** redesign of the [Meeticulous No-S
 
 - **Live Vercel Demo:** https://meeticulous-no-show-calculator.vercel.app/
 - **GitHub Repository:** https://github.com/Shashgavhale30/meeticulous
-- **Companion Assignment (Category 1 — Wall of Love):** [Live Site](https://meeticulous-wall-of-love.vercel.app/) · [GitHub](https://github.com/Shashgavhale30/Meeticulous-WallofLove)
 
 ---
 
